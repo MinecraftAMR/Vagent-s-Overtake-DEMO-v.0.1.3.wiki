@@ -14,4 +14,5 @@ So The idea for VO started after I played FNAE, and I thought I should make a ho
 contact me at:
 
 Discord TheRealMinecraftAMR#4123
-(Business Email Coming Soon)
+Business Email: amrsenorwork2022@gmail.com
+Instagram: SenorAMR/thesenoramr
